@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/config";
 export default function Home() {
   // Get 3 specific bugs for the preview
   const previewBugs = bugsData.filter((b) =>
-    ["hamambocegi", "fare-sican", "pire"].includes(b.slug)
+    ["hamambocegi", "fare-sican", "tahtakurusu"].includes(b.slug)
   );
 
   return (
@@ -53,35 +53,6 @@ export default function Home() {
         </div>
       </section>
 
-      <ServiceCards />
-
-      {/* Stats Section */}
-      <section className="py-16 bg-primary text-white relative overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
-
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">500+</div>
-              <p className="text-primary-100 font-medium tracking-wide">Mutlu Müşteri</p>
-            </div>
-            <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">8+</div>
-              <p className="text-primary-100 font-medium tracking-wide">Yıllık Deneyim</p>
-            </div>
-            <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">15+</div>
-              <p className="text-primary-100 font-medium tracking-wide">Hizmet Bölgesi</p>
-            </div>
-            <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">%100</div>
-              <p className="text-primary-100 font-medium tracking-wide">Güvenli İlaçlar</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Bug Guide Preview */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
@@ -111,6 +82,35 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Stats Section */}
+      <section className="py-16 bg-primary text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">500+</div>
+              <p className="text-primary-100 font-medium tracking-wide">Mutlu Müşteri</p>
+            </div>
+            <div>
+              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">8+</div>
+              <p className="text-primary-100 font-medium tracking-wide">Yıllık Deneyim</p>
+            </div>
+            <div>
+              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">15+</div>
+              <p className="text-primary-100 font-medium tracking-wide">Hizmet Bölgesi</p>
+            </div>
+            <div>
+              <div className="text-4xl md:text-5xl font-bold mb-2 text-accent">%100</div>
+              <p className="text-primary-100 font-medium tracking-wide">Güvenli İlaçlar</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <ServiceCards />
 
       {/* Testimonials */}
       <section className="py-20 bg-slate-50 border-t border-slate-100">

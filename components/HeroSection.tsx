@@ -18,9 +18,9 @@ export default function HeroSection() {
                 }}
             >
                 {/* Lighter, more premium gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-slate-900/60 via-slate-900/20 to-transparent"></div>
                 {/* Subtle branding tint */}
-                <div className="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                <div className="absolute inset-0 bg-primary/5 mix-blend-multiply"></div>
             </div>
 
             <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 mt-12 md:mt-0">

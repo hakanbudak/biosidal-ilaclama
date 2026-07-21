@@ -48,7 +48,7 @@ export default function BugCard({ bug, delay = 0 }: BugCardProps) {
             "karasinek": "https://images.pexels.com/photos/6171297/pexels-photo-6171297.jpeg?auto=compress&cs=tinysrgb&w=800",
             "pire": "https://images.pexels.com/photos/12953356/pexels-photo-12953356.jpeg?auto=compress&cs=tinysrgb&w=800",
             "kene": "https://images.pexels.com/photos/35062495/pexels-photo-35062495.jpeg?auto=compress&cs=tinysrgb&w=800",
-            "tahtakurusu": "https://images.pexels.com/photos/8293670/pexels-photo-8293670.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "tahtakurusu": "/images/tahtakurusu.jpg",
             "ari-esekarisi": "https://images.pexels.com/photos/1685636/pexels-photo-1685636.jpeg?auto=compress&cs=tinysrgb&w=800",
             "guve": "https://images.pexels.com/photos/1502481/pexels-photo-1502481.jpeg?auto=compress&cs=tinysrgb&w=800",
         };
