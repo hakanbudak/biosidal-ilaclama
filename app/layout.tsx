@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import LocalSEOSchema from "@/components/LocalSEOSchema";
+import GoogleAdsPageViewConversion from "@/components/GoogleAdsPageViewConversion";
 import "./globals.css";
 
 const inter = Inter({
@@ -45,6 +46,7 @@ export default function RootLayout({
             gtag('config', 'AW-17944460289');
           `}
         </Script>
+        <GoogleAdsPageViewConversion />
       </body>
     </html>
   );
