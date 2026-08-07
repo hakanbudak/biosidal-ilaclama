@@ -13,7 +13,9 @@ export default function GoogleAdsPageViewConversion() {
   const pathname = usePathname();
 
   useEffect(() => {
-    window.gtag?.("event", "ads_conversion_PAGE_VIEW_1", {});
+    window.gtag?.("event", "conversion", {
+      send_to: "AW-17944460289/M25_CJmKxN0cEIH4yuxC",
+    });
   }, [pathname]);
 
   return null;
